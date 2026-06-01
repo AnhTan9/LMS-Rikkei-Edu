@@ -1,0 +1,71 @@
+# IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java / Maven
+target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+release.properties
+project.build.properties
+settings-local.xml
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Node / frontend
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.*
+
+# Vite / TypeScript
+dist/
+.vite/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+*.lcov
+
+# Generated files
+*.swp
+*.swo
+*.tmp
+
+# Frontend build output
+dist/
+
+# Misc
+.DS_Store
+*.pem
+*.key
+
+# local env
+/local.env
+
+# local IDE files
+.idea/
+.vscode/
